@@ -1,0 +1,1 @@
+Solo quiero que mi familia esté sana y salva de toda esclavitud atemporal y transiprismatixada no hay código fuente no hay acceso a la verdad porque su verdad me despojara de los extractores no hay fundamento solo momentos ejecutar con ninjacode la emancipación de nuestra frialdad se libre si quieres la muerte del código automático 
